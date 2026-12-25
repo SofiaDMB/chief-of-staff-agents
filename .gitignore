@@ -1,0 +1,22 @@
+# Private data never goes in the repo
+clients/
+proposals/
+finance/*
+!finance/CLAUDE.md
+CMO/engagements/*
+!CMO/engagements/README.md
+!CMO/engagements/_template/
+shared/*
+!shared/owner-background.md
+!shared/questions-for-owner.md
+**/logs/
+**/reviews/
+**/weekly/
+**/briefs/
+morning-brief/out/
+morning-brief/data/
+.claude/settings.local.json
+.env*
+*.bak*
+.DS_Store
+__pycache__/
